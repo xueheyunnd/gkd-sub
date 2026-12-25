@@ -1,4 +1,5 @@
 {
+ "id": 8899,
  "name": "圆瑛的GKD订阅",
  "version": 1,
  "author": "xueheyunnd",
@@ -102,7 +103,7 @@
     {
      "key": 1010,
      "name": "自检-text群报数",
-     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "desc": "临时自检组",
      "enable": true,
      "fastQuery": true,
      "rules": [
@@ -117,7 +118,7 @@
     {
      "key": 1011,
      "name": "自检-text记录",
-     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "desc": "临时自检组",
      "enable": true,
      "fastQuery": true,
      "rules": [
@@ -132,7 +133,7 @@
     {
      "key": 1012,
      "name": "自检-desc记录",
-     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "desc": "临时自检组",
      "enable": true,
      "fastQuery": true,
      "rules": [
@@ -147,7 +148,7 @@
     {
      "key": 1013,
      "name": "自检-text微信标题",
-     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "desc": "临时自检组",
      "enable": true,
      "fastQuery": true,
      "rules": [
