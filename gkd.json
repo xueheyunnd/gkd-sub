@@ -1,0 +1,165 @@
+{
+ "name": "圆瑛的GKD订阅",
+ "version": 1,
+ "author": "xueheyunnd",
+ "checkUpdateUrl": "./gkd.version.json",
+ "supportUri": "https://github.com/xueheyunnd/gkd-sub/issues",
+ "globalGroups": [],
+ "categories": [],
+ "apps": [
+  {
+   "id": "com.tencent.mm",
+   "name": "微信",
+   "groups": [
+    {
+     "key": 1000,
+     "name": "群报数-开屏广告跳过",
+     "desc": "同一屏同时出现『群报数/接龙报名』归属条和『跳过』『关闭』才点；3.2/6.2/9秒多次补点，等倒计时走完；不匹配通用『广告』字样，不影响其它小程序",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "([text*=\"群报数\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 3200
+      },
+      {
+       "key": 2,
+       "matches": [
+        "([text*=\"群报数\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 6200
+      },
+      {
+       "key": 3,
+       "matches": [
+        "([text*=\"群报数\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 9000
+      },
+      {
+       "key": 4,
+       "matches": [
+        "([text*=\"群报数\"])&&([text=\"关闭\"])"
+       ],
+       "actionDelay": 6200
+      },
+      {
+       "key": 5,
+       "matches": [
+        "([text*=\"接龙报名\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 3200
+      },
+      {
+       "key": 6,
+       "matches": [
+        "([text*=\"接龙报名\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 6200
+      },
+      {
+       "key": 7,
+       "matches": [
+        "([text*=\"接龙报名\"])&&([text^=\"跳过\"])"
+       ],
+       "actionDelay": 9000
+      },
+      {
+       "key": 8,
+       "matches": [
+        "([text*=\"接龙报名\"])&&([text=\"关闭\"])"
+       ],
+       "actionDelay": 6200
+      }
+     ]
+    },
+    {
+     "key": 1001,
+     "name": "群报数-进入即到记录页",
+     "desc": "小程序内同一屏出现『群报数』归属条与『记录』tab 时，点『记录』；没有群报数特征不动作，避免误伤其它小程序",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "([text*=\"群报数\"])&&([text=\"记录\"])"
+       ],
+       "actionDelay": 1500
+      },
+      {
+       "key": 2,
+       "matches": [
+        "([text*=\"群报数\"])&&([text=\"记录\"])"
+       ],
+       "actionDelay": 5000
+      }
+     ]
+    },
+    {
+     "key": 1010,
+     "name": "自检-text群报数",
+     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "[text*=\"群报数\"]"
+       ]
+      }
+     ]
+    },
+    {
+     "key": 1011,
+     "name": "自检-text记录",
+     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "[text=\"记录\"]"
+       ]
+      }
+     ]
+    },
+    {
+     "key": 1012,
+     "name": "自检-desc记录",
+     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "[desc=\"记录\"]"
+       ]
+      }
+     ]
+    },
+    {
+     "key": 1013,
+     "name": "自检-text微信标题",
+     "desc": "临时自检组，确认选择器能否读到节点，确认完删掉",
+     "enable": true,
+     "fastQuery": true,
+     "rules": [
+      {
+       "key": 1,
+       "matches": [
+        "[text^=\"微信\"]"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
